@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anthony Tian</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <header>
+        <a href="index.html" class="logo">ANTHONY TIAN</a>
+        <nav>
+            <a href="#intro">Intro</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="portfolio.html">Portfolio</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="intro">
+        <div class="hero-content">
+            <p class="greeting">Hello, I'm</p>
+            <h1 class="animated-title">
+                <span class="letter">A</span>
+                <span class="letter">N</span>
+                <span class="letter">T</span>
+                <span class="letter">H</span>
+                <span class="letter">O</span>
+                <span class="letter">N</span>
+                <span class="letter">Y</span>
+            </h1>
+            <p class="intro">
+                I'm a <span class="highlight">Double Degree student at the University of Waterloo &amp; Wilfrid Laurier University</span>,
+                pursuing a Bachelor of Mathematics and a Bachelor of Business Administration.
+                I like <span class="highlight">hockey</span> 🏒 and being invested in the
+                <span class="highlight">stock market</span> 📈.
+            </p>
+            <div class="contact-row">
+                <a href="mailto:27tonytian@gmail.com">✉ 27tonytian@gmail.com</a>
+                <a href="https://linkedin.com/in/anthony-tian-b14020284/" target="_blank">in LinkedIn</a>
+                <a href="#">📍 Toronto, ON</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="experience" id="experience">
+        <div class="section-header">
+            <div class="section-label">Where I've Worked</div>
+            <h2 class="section-title">Experience</h2>
+        </div>
+
+        <div class="job-grid">
+            <a href="jinyu.html" class="job-card">
+                <div class="job-card-top">
+                    <div class="job-logo">
+                        <img src="logos/jyi.png" alt="JYI logo">
+                    </div>
+                    <div class="job-card-info">
+                        <div class="job-role">AI Developer Intern</div>
+                        <div class="job-company">Shanghai Jinyu Intelligent Technology</div>
+                    </div>
+                </div>
+                <div class="job-card-meta">
+                    <span class="meta-pill">May 2026 – Aug 2026</span>
+                    <span class="meta-pill location">📍 Shanghai, China</span>
+                </div>
+                <p class="job-card-preview">
+                    Built AI workflows, cleaned and consolidated data with Pandas, and led international partnership
+                    outreach to expand the company's AI recruitment services.
+                </p>
+                <span class="job-card-cta">Read more →</span>
+            </a>
+
+            <a href="prohockeylife.html" class="job-card">
+                <div class="job-card-top">
+                    <div class="job-logo pink">
+                        <img src="logos/prohockeylife.png" alt="Pro Hockey Life logo">
+                    </div>
+                    <div class="job-card-info">
+                        <div class="job-role">Sales Associate &amp; Pro Shop Technician</div>
+                        <div class="job-company">Pro Hockey Life</div>
+                    </div>
+                </div>
+                <div class="job-card-meta">
+                    <span class="meta-pill">Jul 2023 – Mar 2024</span>
+                    <span class="meta-pill location">📍 Toronto, ON</span>
+                </div>
+                <p class="job-card-preview">
+                    Drove a 50% lift in average transaction value, performed precision skate sharpening and equipment
+                    work, and managed $200K+ in inventory.
+                </p>
+                <span class="job-card-cta">Read more →</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <div class="section-header">
+            <div class="section-label">Things I've Built</div>
+            <h2 class="section-title">Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card" style="--accent: #6c8eef;">
+                <div class="project-icon">🎮</div>
+                <div class="project-title">Connect 4 (Full Stack)</div>
+                <p class="project-desc">
+                    Built a full stack Connect 4 game with a Python backend handling game logic, paired with a React
+                    frontend using HTML, CSS, and JavaScript. Designed API endpoints to handle moves, game resets,
+                    and live updates between frontend and backend.
+                </p>
+                <div class="project-stack">
+                    <span class="stack-chip">Python</span>
+                    <span class="stack-chip">React</span>
+                    <span class="stack-chip">JavaScript</span>
+                    <span class="stack-chip">HTML / CSS</span>
+                </div>
+            </div>
+
+            <div class="project-card" style="--accent: #c9953a;">
+                <div class="project-icon">☕</div>
+                <div class="project-title">Java Games (High School)</div>
+                <p class="project-desc">
+                    Taught myself Java in high school and built backend implementations of Connect 4 and Tic Tac Toe
+                    with full gameplay logic. Focused entirely on the engine side, applying algorithmic thinking,
+                    debugging, and iterative development.
+                </p>
+                <div class="project-stack">
+                    <span class="stack-chip">Java</span>
+                    <span class="stack-chip">Self Taught</span>
+                </div>
+            </div>
+
+            <div class="project-card" style="--accent: #54a87f;">
+                <div class="project-icon">📊</div>
+                <div class="project-title">Stock Screener</div>
+                <p class="project-desc">
+                    Developed a stock screening system capable of analyzing NYSE and NASDAQ equities using live
+                    market data. Built a Python data pipeline to fetch, clean, and process financial metrics, with
+                    a dynamic filtering engine for valuation and momentum strategies.
+                </p>
+                <div class="project-stack">
+                    <span class="stack-chip">Python</span>
+                    <span class="stack-chip">JavaScript</span>
+                    <span class="stack-chip">APIs</span>
+                </div>
+            </div>
+
+            <div class="project-card" style="--accent: #9c7fc0;">
+                <div class="project-icon">λ</div>
+                <div class="project-title">Functional Programming</div>
+                <p class="project-desc">
+                    Wrote recursive algorithms and custom data structures in DrRacket for computer science projects.
+                    Applied functional programming principles including immutability, higher order functions, and
+                    modular design.
+                </p>
+                <div class="project-stack">
+                    <span class="stack-chip">DrRacket</span>
+                    <span class="stack-chip">Functional</span>
+                </div>
+            </div>
+
+            <div class="project-card" style="--accent: #c9953a;">
+                <div class="project-icon">💼</div>
+                <span class="project-status">In Progress</span>
+                <div class="project-title">Wealth Management Certification</div>
+                <p class="project-desc">
+                    Currently working through the Wall Street Prep wealth management curriculum. Applying asset
+                    allocation frameworks, comparing mutual funds and ETFs on cost and liquidity, and building
+                    foundational knowledge of capital markets, equities, and fixed income.
+                </p>
+                <div class="project-stack">
+                    <span class="stack-chip">Wall Street Prep</span>
+                    <span class="stack-chip">Finance</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
